@@ -25,7 +25,7 @@ while True:
     print("Pilih level kesulitan (Mudah/Sedang/Sulit) atau ketik 'exit' untuk keluar")
     level = input(">>>").lower()
     if level == "exit":
-        print("Terima kasih sudah bermain, mas Wahyu! Sampai jumpa!")
+        print("Terima kasih sudah bermain! Sampai jumpa!")
         break
     
     if level not in words_by_level:
